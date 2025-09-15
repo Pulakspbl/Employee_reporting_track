@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5dc8b95063a1acc69e74b4a1072e12b7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5dc8b95063a1acc69e74b4a1072e12b7" ></div>
+        
+    
+<div style="
+    position: fixed;
+    bottom: 50px;
+    left: 50px;
+    width: 150px;
+    z-index:9999;
+    font-size:14px;
+    background-color:white;
+    border:2px solid grey;
+    padding: 10px;
+    ">
+<b>Employee Legend</b><br>
+<i style="background:red;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md Habibuzzaman <br><i style="background:blue;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md.Monjurul Hassan <br><i style="background:green;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md. Shamsud Doha <br><i style="background:purple;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md.Ariful Alam <br><i style="background:orange;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Pulak Chandra Das<br><i style="background:darkred;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md.Sayem Hossain Chowdhury <br><i style="background:lightred;width:10px;height:10px;display:inline-block;margin-right:5px;"></i>Md.Zohurul Hoque <br></div>
+</body>
+<script>
+    
+    
+            var map_5dc8b95063a1acc69e74b4a1072e12b7 = L.map(
+                "map_5dc8b95063a1acc69e74b4a1072e12b7",
+                {
+                    center: [23.7, 90.4],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_70d217ab15ca9e6b24efbbe61345da6f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_70d217ab15ca9e6b24efbbe61345da6f.addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+            var circle_marker_d25fa64395b92818975a359976a1f347 = L.circleMarker(
+                [24.3692324, 88.575337],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_de339fb3824cd3d380a4a1ff9c4e3974 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5dff1191fe0e4b0790c1b23007039e62 = $(`<div id="html_5dff1191fe0e4b0790c1b23007039e62" style="width: 100.0%; height: 100.0%;">Rajshahi, Bangladesh</div>`)[0];
+                popup_de339fb3824cd3d380a4a1ff9c4e3974.setContent(html_5dff1191fe0e4b0790c1b23007039e62);
+            
+        
+
+        circle_marker_d25fa64395b92818975a359976a1f347.bindPopup(popup_de339fb3824cd3d380a4a1ff9c4e3974)
+        ;
+
+        
+    
+    
+            circle_marker_d25fa64395b92818975a359976a1f347.bindTooltip(
+                `<div>
+                     Md Habibuzzaman 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6257a31a867ad85157e68d19e7c88051 = L.circleMarker(
+                [24.3727588, 88.5789995],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_dc55ac70bc06b22d827e390d118e3150 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a47353bbdf1f6d09f0c31933916a1b5a = $(`<div id="html_a47353bbdf1f6d09f0c31933916a1b5a" style="width: 100.0%; height: 100.0%;">Rajshahi, Bangladesh</div>`)[0];
+                popup_dc55ac70bc06b22d827e390d118e3150.setContent(html_a47353bbdf1f6d09f0c31933916a1b5a);
+            
+        
+
+        circle_marker_6257a31a867ad85157e68d19e7c88051.bindPopup(popup_dc55ac70bc06b22d827e390d118e3150)
+        ;
+
+        
+    
+    
+            circle_marker_6257a31a867ad85157e68d19e7c88051.bindTooltip(
+                `<div>
+                     Md Habibuzzaman 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_457435a29b800369dae97b32b8ff4101 = L.polyline(
+                [[24.3692324, 88.575337], [24.3727588, 88.5789995]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+            var circle_marker_7c66184dacf440bca5d6236393d5fadd = L.circleMarker(
+                [22.95495495, 91.4978026],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_cbcdd31fe545d6baeeccd761800fea02 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c1b615eab5ec1dda14ca51cc2eddc43c = $(`<div id="html_c1b615eab5ec1dda14ca51cc2eddc43c" style="width: 100.0%; height: 100.0%;">Feni, Bangladesh</div>`)[0];
+                popup_cbcdd31fe545d6baeeccd761800fea02.setContent(html_c1b615eab5ec1dda14ca51cc2eddc43c);
+            
+        
+
+        circle_marker_7c66184dacf440bca5d6236393d5fadd.bindPopup(popup_cbcdd31fe545d6baeeccd761800fea02)
+        ;
+
+        
+    
+    
+            circle_marker_7c66184dacf440bca5d6236393d5fadd.bindTooltip(
+                `<div>
+                     Md. Shamsud Doha 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_083d100ff34c4f3af6caa99afcda0e38 = L.circleMarker(
+                [23.7253173, 90.4053774],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_697e628ee39ca3ff7b38858f088af44d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1e07508025baaae917437369b08e6b9f = $(`<div id="html_1e07508025baaae917437369b08e6b9f" style="width: 100.0%; height: 100.0%;">Dhaka, Bangladesh</div>`)[0];
+                popup_697e628ee39ca3ff7b38858f088af44d.setContent(html_1e07508025baaae917437369b08e6b9f);
+            
+        
+
+        circle_marker_083d100ff34c4f3af6caa99afcda0e38.bindPopup(popup_697e628ee39ca3ff7b38858f088af44d)
+        ;
+
+        
+    
+    
+            circle_marker_083d100ff34c4f3af6caa99afcda0e38.bindTooltip(
+                `<div>
+                     Md.Ariful Alam 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_09a2b265d24f231516c35309ebd05dac = L.circleMarker(
+                [23.5350933, 89.1710367],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_047a527076b75e457212d2a258f037b0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_abce2a1a7e6bcc66a9d2fc0129152b0d = $(`<div id="html_abce2a1a7e6bcc66a9d2fc0129152b0d" style="width: 100.0%; height: 100.0%;">Jhenaidah, Bangladesh</div>`)[0];
+                popup_047a527076b75e457212d2a258f037b0.setContent(html_abce2a1a7e6bcc66a9d2fc0129152b0d);
+            
+        
+
+        circle_marker_09a2b265d24f231516c35309ebd05dac.bindPopup(popup_047a527076b75e457212d2a258f037b0)
+        ;
+
+        
+    
+    
+            circle_marker_09a2b265d24f231516c35309ebd05dac.bindTooltip(
+                `<div>
+                     Md.Monjurul Hassan 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1faa99e806002c75924d24131403871f = L.circleMarker(
+                [24.8856247, 91.8664201],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_b5afaaa5c304360b76440b9073feda93 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_15fb36d0ac0f6620466fb570c8bb54b6 = $(`<div id="html_15fb36d0ac0f6620466fb570c8bb54b6" style="width: 100.0%; height: 100.0%;">Sylhet, Bangladesh</div>`)[0];
+                popup_b5afaaa5c304360b76440b9073feda93.setContent(html_15fb36d0ac0f6620466fb570c8bb54b6);
+            
+        
+
+        circle_marker_1faa99e806002c75924d24131403871f.bindPopup(popup_b5afaaa5c304360b76440b9073feda93)
+        ;
+
+        
+    
+    
+            circle_marker_1faa99e806002c75924d24131403871f.bindTooltip(
+                `<div>
+                     Md.Sayem Hossain Chowdhury 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b5ae089639db063545884c6d708b44e5 = L.circleMarker(
+                [24.93537, 91.9809967],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_505fef9e0ef974619c63fd00ef113872 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_13055344bc8342a08d9299f0c94c3b9e = $(`<div id="html_13055344bc8342a08d9299f0c94c3b9e" style="width: 100.0%; height: 100.0%;">Molaitila, Bangladesh</div>`)[0];
+                popup_505fef9e0ef974619c63fd00ef113872.setContent(html_13055344bc8342a08d9299f0c94c3b9e);
+            
+        
+
+        circle_marker_b5ae089639db063545884c6d708b44e5.bindPopup(popup_505fef9e0ef974619c63fd00ef113872)
+        ;
+
+        
+    
+    
+            circle_marker_b5ae089639db063545884c6d708b44e5.bindTooltip(
+                `<div>
+                     Md.Sayem Hossain Chowdhury 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e7383a2874fef97492df5260209cde32 = L.polyline(
+                [[24.8856247, 91.8664201], [24.93537, 91.9809967]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+            var circle_marker_6e1254b69890be4ace9f1774cbb69015 = L.circleMarker(
+                [23.7405034, 90.3953794],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_7af43b3539af473c8cc0773b12de97d2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a93e153c5a7a0e16f112b9b1a9af57d = $(`<div id="html_3a93e153c5a7a0e16f112b9b1a9af57d" style="width: 100.0%; height: 100.0%;">Dhaka, Bangladesh</div>`)[0];
+                popup_7af43b3539af473c8cc0773b12de97d2.setContent(html_3a93e153c5a7a0e16f112b9b1a9af57d);
+            
+        
+
+        circle_marker_6e1254b69890be4ace9f1774cbb69015.bindPopup(popup_7af43b3539af473c8cc0773b12de97d2)
+        ;
+
+        
+    
+    
+            circle_marker_6e1254b69890be4ace9f1774cbb69015.bindTooltip(
+                `<div>
+                     Md.Zohurul Hoque 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1fde53f5714e3205b8cbe1482b36b76 = L.circleMarker(
+                [23.7405034, 90.3953794],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_3a4eed3287d83ca64eb9b54699c542f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e2544a25586494111ad33e6d8c99e89 = $(`<div id="html_9e2544a25586494111ad33e6d8c99e89" style="width: 100.0%; height: 100.0%;">Dhaka, Bangladesh</div>`)[0];
+                popup_3a4eed3287d83ca64eb9b54699c542f8.setContent(html_9e2544a25586494111ad33e6d8c99e89);
+            
+        
+
+        circle_marker_d1fde53f5714e3205b8cbe1482b36b76.bindPopup(popup_3a4eed3287d83ca64eb9b54699c542f8)
+        ;
+
+        
+    
+    
+            circle_marker_d1fde53f5714e3205b8cbe1482b36b76.bindTooltip(
+                `<div>
+                     Md.Zohurul Hoque 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_4452c398bd9a6a1188afcd2232496761 = L.polyline(
+                [[23.7405034, 90.3953794], [23.7405034, 90.3953794]],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "lightred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+            var circle_marker_7345f8f09bce2b39b8ed37ba7e22c2a5 = L.circleMarker(
+                [24.0759843, 90.3938194],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_23a1f65ba1751191da1a2ea83b3163e0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a335d40ed078b6bb4a709b796f694369 = $(`<div id="html_a335d40ed078b6bb4a709b796f694369" style="width: 100.0%; height: 100.0%;">Gazipur, Bangladesh</div>`)[0];
+                popup_23a1f65ba1751191da1a2ea83b3163e0.setContent(html_a335d40ed078b6bb4a709b796f694369);
+            
+        
+
+        circle_marker_7345f8f09bce2b39b8ed37ba7e22c2a5.bindPopup(popup_23a1f65ba1751191da1a2ea83b3163e0)
+        ;
+
+        
+    
+    
+            circle_marker_7345f8f09bce2b39b8ed37ba7e22c2a5.bindTooltip(
+                `<div>
+                     Pulak Chandra Das
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5dddf7f2dc60ae3fa13cd4936e694f6d = L.circleMarker(
+                [23.657891, 90.4886606],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+    
+        var popup_5efe6b06acf2c35594f925726f454628 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d970a9a68d995b19c49074352bef7948 = $(`<div id="html_d970a9a68d995b19c49074352bef7948" style="width: 100.0%; height: 100.0%;">Narayanganj, Bangladesh</div>`)[0];
+                popup_5efe6b06acf2c35594f925726f454628.setContent(html_d970a9a68d995b19c49074352bef7948);
+            
+        
+
+        circle_marker_5dddf7f2dc60ae3fa13cd4936e694f6d.bindPopup(popup_5efe6b06acf2c35594f925726f454628)
+        ;
+
+        
+    
+    
+            circle_marker_5dddf7f2dc60ae3fa13cd4936e694f6d.bindTooltip(
+                `<div>
+                     Pulak Chandra Das
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ae2f60ff0fbb352b7c7dd3c27a13a568 = L.polyline(
+                [[24.0759843, 90.3938194], [23.657891, 90.4886606]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_5dc8b95063a1acc69e74b4a1072e12b7);
+        
+</script>
+</html>
